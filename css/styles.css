@@ -166,6 +166,8 @@ section{position:relative;padding:clamp(80px,12vw,150px) 0}
 .how b{font-family:var(--display);font-weight:900;font-size:40px;line-height:1}
 .how h4{margin-top:10px;font-size:17px}
 .how p{color:var(--mute);font-size:15px;margin-top:4px}
+#maleta .list{background:var(--night)}
+#maleta .how{margin-top:56px}
 .diet{margin-top:40px;padding:22px 26px;border-radius:22px;border:1.5px solid rgba(255,176,32,.45);background:rgba(255,107,44,.07)}
 
 /* Footer */

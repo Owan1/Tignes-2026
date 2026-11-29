@@ -172,12 +172,13 @@
     $("bf-text").textContent = " " + V.desayuno;
   }
 
-  function compra() {
-    var KEY = "tignes26-compra", saved = {};
+  // Lista con casillas que se guardan en el móvil (compra y equipaje)
+  function checklist(boxId, data, KEY) {
+    var saved = {};
     try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
     function save() { try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {} }
-    var box = $("shop");
-    Object.keys(V.compra).forEach(function (cat) {
+    var box = $(boxId);
+    Object.keys(data).forEach(function (cat) {
       var card = el("div", "list rv");
       var hd = el("header");
       hd.appendChild(el("h4", null, cat));
@@ -192,7 +193,7 @@
         ct.textContent = n + "/" + boxes.length;
         fill.style.width = (n / boxes.length) * 100 + "%";
       }
-      V.compra[cat].forEach(function (item) {
+      data[cat].forEach(function (item) {
         var key = cat + "|" + item;
         var lab = el("label");
         var cb = el("input"); cb.type = "checkbox"; cb.checked = !!saved[key];
@@ -204,15 +205,28 @@
       upd();
       box.appendChild(card);
     });
-    var how = $("how");
-    V.pasosCompra.forEach(function (s, i) {
+  }
+
+  function pasos(boxId, list) {
+    var how = $(boxId);
+    list.forEach(function (s, i) {
       var d = el("div", "rv");
       d.appendChild(el("b", "grad-text", pad(i + 1)));
       d.appendChild(el("h4", null, s.t));
       d.appendChild(el("p", null, s.p));
       how.appendChild(d);
     });
+  }
+
+  function compra() {
+    checklist("shop", V.compra, "tignes26-compra");
+    pasos("how", V.pasosCompra);
     $("diet").textContent = V.notaDietas;
+  }
+
+  function equipaje() {
+    checklist("pack", V.equipaje, "tignes26-equipaje");
+    pasos("pack-how", V.pasosEquipaje);
   }
 
   function reveal() {
@@ -261,6 +275,7 @@
   pisos();
   comidas();
   compra();
+  equipaje();
   reveal();
   activeNav();
 })();

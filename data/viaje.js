@@ -95,15 +95,28 @@ window.VIAJE = {
 
   // Cambiar un texto de la lista "desmarca" ese elemento en los móviles que ya lo tenían marcado
   compra: {
-    "Desayunos": ["Pan", "Huevos: 2 docenas", "Fuet, jamón y queso", "Atún: 6 latas", "Cereales y avena", "Yogures: 32", "Leche sin lactosa: 6 L", "Leche de avena: 2 L", "Café de filtro: 2 paquetes", "Mandarinas y plátanos"],
-    "Cenas y vuelta": ["Pasta: 2,5 kg (1 kg sin gluten)", "Tomate frito: 4 botes", "Huevos y parmesano", "Bacon, aparte", "Pizzas: 4 (1 sin gluten)", "Caldo: 4 L", "Pan y embutido para bocatas"],
-    "Picoteo y pista": ["Patatas: 6 bolsas", "Aceitunas: 3 botes", "Nachos: 2 bolsas", "Frutos secos: 1 kg", "Galletas y chocolate", "Fruta para la pista", "Barritas: cada uno las suyas"],
-    "Bebida": ["Cerveza: unas 100", "Cerveza sin gluten: 12", "Clara: 12", "Ron y cola", "Ginebra, si alguien quiere", "Agua: 2 packs"]
+    "Desayunos": ["Pan", "Huevos: 3 docenas", "Fuet, jamón y queso", "Atún: 6 latas", "Cereales y avena", "Yogur: 1 kg", "Leche sin lactosa: 6 L", "Leche de avena: 2 L", "Café de filtro: 2 paquetes", "Mandarinas y plátanos"],
+    "Cenas y vuelta": ["Pasta: 2,5 kg (1 kg sin gluten)", "Tomate frito: 4 botes", "Huevos y parmesano", "Bacon, aparte", "Pizzas: 10 (1 sin gluten)", "Caldo: 4 L", "Pan y embutido para bocatas"],
+    "Picoteo y pista": ["Patatas: 6 bolsas", "Aceitunas: 3 botes", "Nachos: 2 bolsas", "Frutos secos: 1 kg", "Galletas", "Tabletas de chocolate", "Panettone de chocolate: 2", "Fruta para la pista", "Barritas: cada uno las suyas"],
+    "Bebida": ["Cerveza: 30", "Cerveza sin gluten: 12", "Clara: 12", "Ron y cola", "Ginebra, si alguien quiere", "Agua: 2 packs"]
   },
   pasosCompra: [
     { t: "Cada piso, lo suyo", p: "Cada piso se gestiona su comida y su compra, y la sube al Tricount." },
     { t: "Todo desde BCN", p: "Lo fresco también se puede comprar aquí. Un par de días antes, y al coche con más sitio." },
     { t: "Fondue o raclette", p: "Se pueden alquilar en los apartamentos, por si vuestro piso se anima." }
   ],
-  notaDietas: "Hay que contar con opciones sin gluten, sin carne y sin lactosa. ¿Alguna alergia o dieta? Díselo al responsable de compra de tu piso."
+  notaDietas: "Hay que contar con opciones sin gluten, sin carne y sin lactosa. ¿Alguna alergia o dieta? Díselo al responsable de compra de tu piso.",
+
+  // Material y equipaje: checklist personal (se guarda en cada móvil)
+  equipaje: {
+    "Para esquiar": ["Esquís o tabla, y bastones", "Botas", "Casco", "Máscara y gafas de sol", "Guantes", "Braga de cuello", "Chaqueta y pantalón de esquí", "Capa térmica: 2 mudas", "Calcetines de esquí: 3 pares", "Crema solar y cacao"],
+    "Ropa, la justa": ["Ropa interior y calcetines", "Un pantalón para el après", "Dos jerséis o sudaderas", "Gorro", "Calzado para la nieve", "Pijama", "Bañador y chanclas para el spa"],
+    "Papeles y neceser": ["DNI", "Tarjeta sanitaria europea", "Neceser pequeño", "Medicinas, si tomas", "Cargador y batería externa"]
+  },
+  pasosEquipaje: [
+    { t: "Una bolsa blanda", p: "Mejor que una maleta rígida: se encaja en cualquier hueco del maletero." },
+    { t: "Botas y casco, juntos", p: "En la bolsa de las botas. Con eso y la bolsa, ya vas." },
+    { t: "Esquís en funda", p: "Por coche, al portaesquís o a la furgo. Nada de sueltos." },
+    { t: "Lo puesto no ocupa", p: "Viaja con el forro y la chaqueta de esquí puestos." }
+  ]
 };
