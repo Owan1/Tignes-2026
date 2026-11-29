@@ -12,10 +12,10 @@ window.VIAJE = {
   grupo: [
     "Dani", "Anna Oliveras", "Jorge", "Bea", "Maria", "Baldó", "Marc Puente", "Àngels",
     "Pati", "Laura", "Anna Olivella", "Iago", "Jordina", "Elena", "Marc Segovia",
-    "Meri", "Joan", "Christian", "Roger", "Goday", "Simoneta", "Carlos"
+    "Franqui", "Joan", "Christian", "Roger", "Goday", "Simoneta", "Carlos"
   ],
   // En el banner de nombres: las chicas van en naranja y los chicos en blanco
-  chicas: ["Anna Oliveras", "Bea", "Maria", "Àngels", "Pati", "Laura", "Anna Olivella", "Jordina", "Elena", "Meri", "Simoneta"],
+  chicas: ["Anna Oliveras", "Bea", "Maria", "Àngels", "Pati", "Laura", "Anna Olivella", "Jordina", "Elena", "Franqui", "Simoneta"],
 
   cifras: [
     { n: "22", t: "esquiadores", destacado: true },
@@ -41,7 +41,7 @@ window.VIAJE = {
       coches: [
         { nombre: "Coche de Pati", hora: "Mañana", portaesquis: true, gente: ["Pati", "Jorge", "Anna Olivella", "Iago", "Laura"] },
         { nombre: "Coche de Kro", hora: "Mañana", portaesquis: null, externo: true, gente: ["Simoneta"] },
-        { nombre: "Coche de Goday", hora: "14:00", portaesquis: false, gente: ["Goday", "Marc Segovia", "Meri", "Carlos"] },
+        { nombre: "Coche de Goday", hora: "14:00", portaesquis: false, gente: ["Goday", "Marc Segovia", "Franqui", "Carlos"] },
         { nombre: "Furgo de Puente", hora: "15–17 h", portaesquis: true, gente: ["Marc Puente", "Àngels", "Christian", "Joan"] }
       ]
     }
@@ -68,7 +68,7 @@ window.VIAJE = {
       residencia: "yeti", nombre: "Yeti 2.1", resumen: "8 personas · 85 m² · 3 baños",
       detalle: "2ª planta · balcón al sur · sofá cama doble en el salón",
       fotos: [["img/yeti21-salon.webp", "Salón y comedor del Yeti 2.1"], ["img/yeti21-habitacion.webp", "Habitación doble del Yeti 2.1"]],
-      gente: ["Dani", "Anna Oliveras", "Maria", "Baldó", "Meri", "Marc Segovia", "Christian", "Simoneta"]
+      gente: ["Dani", "Anna Oliveras", "Maria", "Baldó", "Franqui", "Marc Segovia", "Christian", "Simoneta"]
     },
     {
       residencia: "yeti", nombre: "Yeti 03", resumen: "6 personas · 70 m² · 2 baños",
