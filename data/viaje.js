@@ -109,8 +109,8 @@ window.VIAJE = {
 
   // Material y equipaje: checklist personal (se guarda en cada móvil)
   equipaje: {
-    "Para esquiar": ["Esquís o tabla, y bastones", "Botas", "Casco", "Máscara y gafas de sol", "Guantes finos y gordos", "Braga de cuello", "Chaqueta y pantalón de esquí", "Plumas", "Walkie-talkie", "Capa térmica: 2 mudas", "Calcetines de esquí: 3 pares", "Crema solar y cacao"],
-    "Ropa, la justa": ["Ropa interior y calcetines", "1–2 pantalones", "2–3 camisetas", "1 jersey", "Gorro", "Calzado para la nieve", "Pijama", "Bañador y chanclas para el spa"],
+    "Para esquiar": ["Esquís o tabla, y bastones", "Botas", "Casco", "Máscara y gafas de sol", "Guantes finos y gordos", "Braga de cuello", "Chaqueta y pantalón de esquí", "Plumas", "Walkie-talkie", "Capa térmica", "Calcetines de esquí", "Crema solar y cacao"],
+    "Ropa, la justa": ["Un par de mudas", "Pantalones", "Camisetas", "Jersey", "Gorro", "Calzado para la nieve", "Pijama", "Bañador y chanclas para el spa"],
     "Papeles y neceser": ["DNI", "Tarjeta sanitaria europea", "Neceser pequeño", "Medicinas, si tomas", "Cargador y batería externa"]
   },
   pasosEquipaje: [

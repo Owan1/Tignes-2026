@@ -23,18 +23,17 @@
     var start = new Date(V.fechas.salida).getTime();
     var end = new Date(V.fechas.fin).getTime();
     var E = { d: $("d"), h: $("h"), m: $("m"), s: $("s") };
-    var msg = $("msg"), when = $("when");
-    function setMsg(pre, big, sub) {
+    var msg = $("msg");
+    function setMsg(pre, big) {
       msg.textContent = pre;
       msg.appendChild(el("b", "grad-text", big));
-      when.textContent = sub;
     }
     function tick() {
       var now = Date.now(), diff = start - now;
       if (diff <= 0) {
         E.d.textContent = E.h.textContent = E.m.textContent = E.s.textContent = "00";
-        if (now < end) setMsg("", "¡ESTAMOS EN TIGNES!", "Nos vemos en pista.");
-        else setMsg("Hasta ", "TIGNES 2027", "Gracias por un puente épico.");
+        if (now < end) setMsg("", "¡ESTAMOS EN TIGNES!");
+        else setMsg("Hasta ", "TIGNES 2027");
         return;
       }
       var s = Math.floor(diff / 1000);
