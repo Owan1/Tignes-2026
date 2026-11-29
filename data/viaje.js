@@ -14,6 +14,8 @@ window.VIAJE = {
     "Pati", "Laura", "Anna Olivella", "Iago", "Jordina", "Elena", "Marc Segovia",
     "Meri", "Joan", "Christian", "Roger", "Goday", "Simoneta", "Carlos"
   ],
+  // En el banner de nombres: las chicas van en naranja y los chicos en blanco
+  chicas: ["Anna Oliveras", "Bea", "Maria", "Àngels", "Pati", "Laura", "Anna Olivella", "Jordina", "Elena", "Meri", "Simoneta"],
 
   cifras: [
     { n: "22", t: "esquiadores", destacado: true },

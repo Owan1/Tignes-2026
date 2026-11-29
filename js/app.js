@@ -63,13 +63,12 @@
   }
 
   function marquee() {
-    // Dos filas en sentidos opuestos; la segunda empieza a mitad del grupo
-    var box = $("marquee"), g = V.grupo, mid = Math.ceil(g.length / 2);
-    [g, g.slice(mid).concat(g.slice(0, mid))].forEach(function (names, i) {
-      var t = el("div", "track" + (i ? " rev" : ""));
-      names.concat(names).forEach(function (n) { t.appendChild(el("span", null, n)); });
-      box.appendChild(t);
+    // Una fila; el grupo va dos veces para que el bucle no tenga corte
+    var t = el("div", "track"), chicas = V.chicas || [];
+    V.grupo.concat(V.grupo).forEach(function (n) {
+      t.appendChild(el("span", chicas.indexOf(n) > -1 ? "chica" : null, n));
     });
+    $("marquee").appendChild(t);
   }
 
   function cifras() {
