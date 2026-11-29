@@ -227,7 +227,15 @@
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
         if (!e.isIntersecting) return;
-        links.forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id); });
+        links.forEach(function (a) {
+          var on = a.getAttribute("href") === "#" + e.target.id;
+          a.classList.toggle("on", on);
+          if (on) {
+            // En móvil el menú se desplaza: centra la sección activa
+            var ul = a.closest("ul");
+            ul.scrollTo({ left: a.offsetLeft - ul.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2, behavior: reduce ? "auto" : "smooth" });
+          }
+        });
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
     links.forEach(function (a) {
