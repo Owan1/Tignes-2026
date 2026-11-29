@@ -93,6 +93,7 @@
         left.appendChild(el("h4", null, c.nombre));
         if (c.portaesquis === true) left.appendChild(el("span", "badge", "Portaesquís"));
         if (c.portaesquis === false) left.appendChild(el("span", "badge no", "Sin portaesquís"));
+        if (c.externo) left.appendChild(el("span", "badge no", "Coche amigo"));
         var time = el("div", "t-time", c.hora);
         time.appendChild(el("small", null, ola.dia.split(" ")[0].toLowerCase()));
         top.appendChild(left); top.appendChild(time);
@@ -112,6 +113,13 @@
       rules.appendChild(d);
     });
     $("skis").textContent = V.notaEsquis;
+    if (/^https:\/\//.test(V.tricount || "")) {
+      var tc = el("a", "btn dark rv", "Abrir el Tricount ↗");
+      tc.href = V.tricount; tc.target = "_blank"; tc.rel = "noopener";
+      var tb = el("div", "btns");
+      tb.appendChild(tc);
+      $("skis").after(tb);
+    }
   }
 
   function mapsLinks() {

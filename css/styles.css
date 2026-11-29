@@ -109,6 +109,8 @@ section{position:relative;padding:clamp(80px,12vw,150px) 0}
 .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--grad);color:var(--night);transition:transform .2s,box-shadow .2s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,107,44,.35)}
+.btn.dark{background:var(--night);color:var(--snow);margin-top:24px}
+.btn.dark:hover{box-shadow:0 12px 30px rgba(10,15,28,.35)}
 .btn.ghost{background:transparent;color:var(--snow);border:1.5px solid rgba(255,255,255,.3)}
 .btn.ghost:hover{border-color:var(--amber);box-shadow:none}
 .btn:focus-visible,.nav a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}

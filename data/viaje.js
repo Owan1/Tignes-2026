@@ -4,13 +4,13 @@
 
 window.VIAJE = {
   fechas: {
-    salida: "2026-12-04T08:00:00+01:00", // objetivo de la cuenta atrás
+    salida: "2026-12-04T10:00:00+01:00", // objetivo de la cuenta atrás
     fin: "2026-12-08T23:59:00+01:00"     // a partir de aquí: "Hasta el año que viene"
   },
 
-  // Nombres de pila (la web es pública: sin apellidos)
+  // Nombres de pila (la web es pública). Solo los nombres repetidos llevan el apellido entero
   grupo: [
-    "Dani", "Anna O.", "Jorge", "Bea", "Maria", "Baldó", "Marc Puente", "Àngels",
+    "Dani", "Anna Oliveras", "Jorge", "Bea", "Maria", "Baldó", "Marc Puente", "Àngels",
     "Pati", "Laura", "Anna Olivella", "Iago", "Jordina", "Elena", "Marc Segovia",
     "Meri", "Joan", "Christian", "Roger", "Goday", "Simoneta", "Carlos"
   ],
@@ -19,11 +19,11 @@ window.VIAJE = {
     { n: "22", t: "riders", destacado: true },
     { n: "4", t: "noches en Les Almes" },
     { n: "3", t: "días de forfait" },
-    { n: "6", t: "coches, dos olas" },
+    { n: "5", t: "coches, dos olas" },
     { n: "3", t: "pisos" }
   ],
 
-  // portaesquis: true / false / null (sin dato)
+  // portaesquis: true / false / null (sin dato) · externo: true = coche de fuera del grupo
   coches: [
     {
       dia: "Jueves 3",
@@ -38,12 +38,15 @@ window.VIAJE = {
       nota: "El grueso del grupo",
       coches: [
         { nombre: "Coche de Pati", hora: "Mañana", portaesquis: true, gente: ["Pati", "Jorge", "Anna Olivella", "Iago", "Laura"] },
-        { nombre: "Coche de Kro", hora: "Mañana", portaesquis: null, gente: ["Kro", "Simoneta"] },
+        { nombre: "Coche de Kro", hora: "Mañana", portaesquis: null, externo: true, gente: ["Simoneta"] },
         { nombre: "Coche de Goday", hora: "14:00", portaesquis: false, gente: ["Goday", "Marc Segovia", "Meri", "Carlos"] },
-        { nombre: "Furgo de Puente", hora: "15–17 h", portaesquis: true, gente: ["Marc Puente", "Àngels", "Marta", "Christian", "Joan"] }
+        { nombre: "Furgo de Puente", hora: "15–17 h", portaesquis: true, gente: ["Marc Puente", "Àngels", "Christian", "Joan"] }
       ]
     }
   ],
+
+  // Enlace al Tricount del viaje (vacío = no se muestra el botón)
+  tricount: "https://tricount.com/tpzfcjCcwjlFViZBui",
 
   normasCoches: [
     { t: "Cada coche se organiza", p: "El conductor cierra con los suyos la hora y el punto de recogida." },
@@ -78,30 +81,29 @@ window.VIAJE = {
       gente: ["Marc Puente", "Àngels", "Jordina", "Elena", "Joan", "Roger", "Goday", "Carlos"]
     }
   ],
-  notaPisos: "En el Yeti: jacuzzi XXL, sauna, hammam y baño frío (+16), guardaesquís con secabotas, sábanas y toallas, raclette y fondue. Entrada a las 17:00, salida a las 9:00.",
+  notaPisos: "En el Yeti: jacuzzi XXL, sauna, hammam y baño frío (+16), guardaesquís con secabotas, sábanas y toallas. Entrada a las 17:00, salida a las 9:00. En los apartamentos se puede alquilar fondue o raclette.",
 
   // destacado: true marca el día con el degradado
   comidas: [
     { n: "04", dia: "Viernes", comida: "En ruta", cena: "Llegada: pizzas y caldo" },
-    { n: "05", dia: "Sábado", comida: "Ligera en pista", cena: "Pasta al pomodoro" },
-    { n: "06", dia: "Domingo", comida: "Ligera en pista", cena: "Carbonara (y una sin carne)" },
-    { n: "07", dia: "Lunes", comida: "Ligera en pista", cena: "Fondue de grupo en restaurante", destacado: true },
+    { n: "05", dia: "Sábado", comida: "Picoteo en pista y comer algo", cena: "Pasta al pomodoro" },
+    { n: "06", dia: "Domingo", comida: "Picoteo en pista y comer algo", cena: "Carbonara (y una sin carne)" },
+    { n: "07", dia: "Lunes", comida: "Picoteo en pista y comer algo", cena: "Fondue de grupo en restaurante", destacado: true },
     { n: "08", dia: "Martes", comida: "Bocatas para la vuelta", cena: "En casa" }
   ],
   desayuno: "pan, huevos, fuet, queso, atún, cereales, yogur, avena, mandarinas y plátanos. Café de filtro. Y caldito en casa antes del après-ski para quien pase.",
 
   // Cambiar un texto de la lista "desmarca" ese elemento en los móviles que ya lo tenían marcado
   compra: {
-    "Desayunos": ["Pan: fresco allí", "Huevos: 2 docenas", "Fuet, jamón y queso", "Atún: 6 latas", "Cereales y avena", "Yogures: 32", "Leche sin lactosa: 6 L", "Leche de avena: 2 L", "Café de filtro: 2 paquetes", "Mandarinas y plátanos"],
+    "Desayunos": ["Pan", "Huevos: 2 docenas", "Fuet, jamón y queso", "Atún: 6 latas", "Cereales y avena", "Yogures: 32", "Leche sin lactosa: 6 L", "Leche de avena: 2 L", "Café de filtro: 2 paquetes", "Mandarinas y plátanos"],
     "Cenas y vuelta": ["Pasta: 2,5 kg (1 kg sin gluten)", "Tomate frito: 4 botes", "Huevos y parmesano", "Bacon, aparte", "Pizzas: 4 (1 sin gluten)", "Caldo: 4 L", "Pan y embutido para bocatas"],
     "Picoteo y pista": ["Patatas: 6 bolsas", "Aceitunas: 3 botes", "Nachos: 2 bolsas", "Frutos secos: 1 kg", "Galletas y chocolate", "Fruta para la pista", "Barritas: cada uno las suyas"],
     "Bebida": ["Cerveza: unas 100", "Cerveza sin gluten: 12", "Clara: 12", "Ron y cola", "Ginebra, si alguien quiere", "Agua: 2 packs"]
   },
   pasosCompra: [
-    { t: "Un responsable por piso", p: "Cada piso hace su compra y la sube al Tricount." },
-    { t: "Compra grande en BCN", p: "Dos días antes, y al coche con más sitio." },
-    { t: "Lo fresco, allí", p: "Pan, carne y fruta en el súper de Tignes al llegar." },
-    { t: "Pasar lista", p: "Al acabar, compartir lo comprado para no repetir." }
+    { t: "Cada piso, lo suyo", p: "Cada piso se gestiona su comida y su compra, y la sube al Tricount." },
+    { t: "Todo desde BCN", p: "Lo fresco también se puede comprar aquí. Un par de días antes, y al coche con más sitio." },
+    { t: "Fondue o raclette", p: "Se pueden alquilar en los apartamentos, por si vuestro piso se anima." }
   ],
   notaDietas: "Hay que contar con opciones sin gluten, sin carne y sin lactosa. ¿Alguna alergia o dieta? Díselo al responsable de compra de tu piso."
 };

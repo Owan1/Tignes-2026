@@ -38,4 +38,4 @@ Abre `index.html` con doble clic: funciona sin servidor.
 
 ## Privacidad
 
-La web es pública para quien tenga el enlace. Por eso usa solo nombres de pila, no dice a quién corresponde cada dieta y no enlaza el Tricount. Tiene `noindex` para que no salga en buscadores.
+La web es pública para quien tenga el enlace. Por eso usa solo nombres de pila (los que se repiten llevan el apellido para distinguirlos) y no dice a quién corresponde cada dieta. Sí enlaza el Tricount del viaje: quien tenga el enlace de la web puede entrar en él, así que no lo compartas fuera del grupo. Tiene `noindex` para que no salga en buscadores.
