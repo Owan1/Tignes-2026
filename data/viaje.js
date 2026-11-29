@@ -16,7 +16,7 @@ window.VIAJE = {
   ],
 
   cifras: [
-    { n: "22", t: "riders", destacado: true },
+    { n: "22", t: "esquiadores", destacado: true },
     { n: "4", t: "noches en Les Almes" },
     { n: "3", t: "días de forfait" },
     { n: "5", t: "coches, dos olas" },

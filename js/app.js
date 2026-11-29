@@ -63,8 +63,13 @@
   }
 
   function marquee() {
-    var track = $("track");
-    V.grupo.concat(V.grupo).forEach(function (n) { track.appendChild(el("span", null, n + " ✦")); });
+    // Dos filas en sentidos opuestos; la segunda empieza a mitad del grupo
+    var box = $("marquee"), g = V.grupo, mid = Math.ceil(g.length / 2);
+    [g, g.slice(mid).concat(g.slice(0, mid))].forEach(function (names, i) {
+      var t = el("div", "track" + (i ? " rev" : ""));
+      names.concat(names).forEach(function (n) { t.appendChild(el("span", null, n)); });
+      box.appendChild(t);
+    });
   }
 
   function cifras() {
