@@ -88,7 +88,7 @@ window.VIAJE = {
     { n: "04", dia: "Viernes", comida: "En ruta", cena: "Llegada: pizzas y caldo" },
     { n: "05", dia: "Sábado", comida: "Picoteo en pista y comer algo", cena: "Pasta al pomodoro" },
     { n: "06", dia: "Domingo", comida: "Picoteo en pista y comer algo", cena: "Carbonara (y una sin carne)" },
-    { n: "07", dia: "Lunes", comida: "Picoteo en pista y comer algo", cena: "Fondue de grupo en restaurante", destacado: true },
+    { n: "07", dia: "Lunes", comida: "Picoteo en pista y comer algo", cena: "Fondue en casa", destacado: true },
     { n: "08", dia: "Martes", comida: "Bocatas para la vuelta", cena: "En casa" }
   ],
   desayuno: "pan, huevos, fuet, queso, atún, cereales, yogur, avena, mandarinas y plátanos. Café de filtro. Y caldito en casa antes del après-ski para quien pase.",
@@ -110,7 +110,7 @@ window.VIAJE = {
   // Material y equipaje: checklist personal (se guarda en cada móvil)
   equipaje: {
     "Para esquiar": ["Esquís o tabla, y bastones", "Botas", "Casco", "Máscara y gafas de sol", "Guantes finos y gordos", "Braga de cuello", "Chaqueta y pantalón de esquí", "Plumas", "Walkie-talkie", "Capa térmica", "Calcetines de esquí", "Crema solar y cacao"],
-    "Ropa, la justa": ["Un par de mudas", "Pantalones", "Camisetas", "Jersey", "Gorro", "Calzado para la nieve", "Pijama", "Bañador y chanclas para el spa"],
+    "Ropa, la justa": ["Un par de mudas", "Jersey", "Gorro", "Calzado para la nieve", "Pijama", "Bañador y chanclas para el spa"],
     "Papeles y neceser": ["DNI", "Tarjeta sanitaria europea", "Neceser pequeño", "Medicinas, si tomas", "Cargador y batería externa"]
   },
   pasosEquipaje: [
